@@ -1,282 +1,113 @@
 <!doctype html>
-<html lang="fr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090713"><title>ZYVANTA — Create without limits</title>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ORVÉLY — ressources numériques pour créer, organiser et développer tes contenus.">
+<title>ORVÉLY — Digital tools for creators</title>
 <style>
-:root{--bg:#090713;--panel:#171229;--line:#39305d;--text:#f8f6ff;--muted:#b8b0d1;--purple:#a34cff;--blue:#6b8cff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#28105a 0,transparent 34%),radial-gradient(ellipse at 0% 50%,#160d31 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
-a{color:inherit;text-decoration:none}header{max-width:1220px;margin:auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:950;letter-spacing:1px}.brandmark{width:37px;height:37px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(140deg,#d58aff,#7439ed 55%,#3977ff);box-shadow:0 0 30px #873cff70;font-size:27px;font-weight:1000;font-style:italic}.brand span:last-child{color:#bd75ff}
-nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:13px;color:var(--muted);font-weight:650}nav a:hover{color:white}
-main{max-width:1220px;margin:auto;padding:15px 24px 70px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:35px 0 52px;min-height:380px}
-.pill{display:inline-flex;padding:9px 14px;border:1px solid #5a3b91;background:#21153d;border-radius:999px;color:#e5d6ff;font-size:12px;font-weight:750}
-.eyebrow{font-size:11px;letter-spacing:2px;color:#bd7bff;font-weight:900}.hero h1{font-size:clamp(43px,6.5vw,76px);line-height:.98;letter-spacing:-3.5px;margin:18px 0}.gradient{background:linear-gradient(95deg,#c65cff,#8a7cff 48%,#63caff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:16px;line-height:1.7;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-button{border:0;border-radius:999px;padding:12px 18px;font-weight:800;color:white;background:linear-gradient(100deg,#9a39f5,#704dff 55%,#458dff);cursor:pointer;box-shadow:0 7px 25px #803eff30}button:hover{filter:brightness(1.13)}.outline{background:#17132a;border:1px solid #7560aa;box-shadow:none}
-.hero-art{position:relative;min-height:310px;display:grid;place-items:center}.hero-art:before{content:"";position:absolute;inset:15% 5%;border-radius:50%;border:2px solid #8e42ff;transform:rotate(-13deg);box-shadow:0 0 30px #843bff80,inset 0 0 25px #843bff40}
-.big-z{font-size:clamp(170px,24vw,285px);font-weight:1000;font-style:italic;line-height:1;color:#a86aff;text-shadow:0 7px 0 #4d27a6,0 0 30px #9a4dff,0 0 75px #6d35ff;transform:rotate(-7deg);z-index:1}.float{position:absolute;padding:13px 17px;border-radius:17px;border:1px solid #6549a3;background:#17112c;color:#d7baff;font-size:26px;box-shadow:0 12px 30px #0007}.f1{top:12%;left:10%}.f2{top:8%;right:9%}.f3{bottom:12%;left:18%}.f4{bottom:16%;right:10%}
-.tools-layout{display:grid;grid-template-columns:1.15fr repeat(5,1fr);gap:14px}.tools-intro{display:flex;flex-direction:column;justify-content:center}.tools-intro h2{font-size:29px;line-height:1.1;margin:10px 0}.tools-intro p,.sectionhead p{color:var(--muted);line-height:1.6;font-size:14px}.tools{display:contents}.tool{background:linear-gradient(150deg,#1b1530,#111020);border:1px solid #332a53;border-radius:20px;padding:18px 15px;display:flex;flex-direction:column;min-width:0}.tool .ico{font-size:27px}.tool h3{font-size:16px;line-height:1.2;margin:13px 0 7px}.tool p{font-size:12px;color:var(--muted);line-height:1.5;flex:1}.tool button{align-self:flex-start;padding:9px 13px;font-size:12px;margin-top:8px}
-.workspace{margin-top:24px;display:none;background:linear-gradient(145deg,#1a1430,#111020);border:1px solid #5a3c8b;border-radius:20px;padding:22px}.workspace.show{display:block}.workspace p{color:var(--muted);font-size:13px}.field{width:100%;padding:13px;border-radius:11px;border:1px solid #51436f;background:#0d0a19;color:white;margin:8px 0 12px;font:inherit}.result{white-space:pre-wrap;background:#0d0a19;border:1px solid var(--line);border-radius:13px;padding:16px;margin-top:14px;min-height:55px;color:#eee8ff;line-height:1.65}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:42px}.saved-panel,.pricecard{background:linear-gradient(145deg,#1b1530,#111020);border:1px solid #3c3062;border-radius:22px;padding:25px}.saved-panel h2{font-size:27px;margin:10px 0}.saved-panel p{color:var(--muted);line-height:1.6;font-size:14px}.saved-list{display:grid;gap:12px;margin-top:18px}.saved-item{background:#0d0a19;border:1px solid var(--line);border-radius:13px;padding:14px}.saved-item h4{margin:0 0 7px}.saved-item small{color:var(--muted)}.saved-item pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#e5e6f5;font:inherit;font-size:13px;line-height:1.55}.saved-actions{display:flex;gap:8px;flex-wrap:wrap}.saved-actions button{font-size:12px;padding:8px 12px}
-.pricing{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.pricecard{padding:20px}.pricecard.featured{border:1px solid #9c58ff;box-shadow:0 0 28px #863eff25}.price{font-size:32px;font-weight:950;margin:12px 0}.pricecard li{color:var(--muted);margin:9px 0;font-size:13px}.note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:15px}.footer{border-top:1px solid #302747;margin-top:55px;padding-top:20px;color:var(--muted);font-size:12px;line-height:1.7;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:1050px){.tools-layout{grid-template-columns:repeat(3,1fr)}.tools-intro{grid-column:1/-1}}@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{grid-template-columns:1fr}.hero-art{min-height:230px}.big-z{font-size:190px}.split{grid-template-columns:1fr}.tools-layout{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){main{padding-left:16px;padding-right:16px}.tools-layout,.pricing{grid-template-columns:1fr}.hero h1{letter-spacing:-2px}}
-
-.account-box{margin-top:22px;padding:20px;border:1px solid #514078;border-radius:17px;background:#100c20}
-.account-box h3{margin:0 0 8px}.account-box p{color:var(--muted);font-size:13px;line-height:1.55}
-.account-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.account-grid .field{margin:0}.account-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
-.account-actions button{font-size:12px}.account-status{margin-top:10px;color:#cdb6ff;font-size:13px;line-height:1.5}
-.online-list{display:grid;gap:10px;margin-top:12px}.online-item{padding:13px;border:1px solid var(--line);border-radius:12px;background:#0d0a19}
-.online-item h4{margin:0 0 7px}.online-item pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#e5e6f5;font:inherit;font-size:13px;line-height:1.5}
-@media(max-width:600px){.account-grid{grid-template-columns:1fr}}
-
-</style></head><body>
-<header><a class="brand" href="#accueil"><span class="brandmark">Z</span> ZYVANTA<span>.</span></a><nav><a href="#accueil">Accueil</a><a href="#outils">Outils</a><a href="#mes-creations">Mes créations</a><a href="#offres">Offres</a><a href="#apropos">À propos</a></nav></header>
+:root{--ink:#171923;--muted:#707481;--paper:#fbfaf8;--card:#fff;--line:#e8e5e0;--accent:#6e63f6;--accent2:#e9e6ff;--dark:#24243a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{max-width:1160px;margin:auto;padding:0 24px}
+.top{background:var(--dark);color:white;text-align:center;padding:9px 14px;font-size:12px;letter-spacing:.08em}
+header{position:sticky;top:0;background:#fbfaf8ed;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-size:23px;font-weight:850;letter-spacing:.16em}.logo span{color:var(--accent)}
+.links{display:flex;gap:28px;color:#555968;font-size:13px}.navright{display:flex;align-items:center;gap:12px}
+.btn{border:0;border-radius:999px;background:var(--ink);color:white;padding:13px 20px;font-weight:700;font-size:13px;transition:.2s}.btn:hover{transform:translateY(-2px);opacity:.9}.btn.light{background:white;color:var(--ink);border:1px solid var(--line)}.btn.purple{background:var(--accent)}
+.cartbtn{border:1px solid var(--line);background:white;border-radius:999px;padding:10px 14px;font-weight:700}
+.hero{padding:86px 0 74px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
+.kicker{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:var(--accent);font-weight:800}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-.055em;margin:18px 0 20px;max-width:680px}
+.hero p{font-size:17px;line-height:1.7;color:var(--muted);max-width:510px}.heroactions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.visual{min-height:390px;border-radius:30px;background:linear-gradient(145deg,#eeeaff,#d9d4ff 48%,#f6e8df);position:relative;overflow:hidden;padding:28px;display:flex;align-items:center;justify-content:center}
+.visual:before,.visual:after{content:"";position:absolute;border-radius:50%;background:#ffffff55}.visual:before{width:280px;height:280px;right:-60px;top:-70px}.visual:after{width:190px;height:190px;left:-65px;bottom:-75px}
+.mock{position:relative;z-index:1;width:min(330px,90%);background:#fff;border-radius:18px;padding:22px;box-shadow:0 28px 70px #37305b33;transform:rotate(-4deg)}
+.mocktop{display:flex;justify-content:space-between;color:#8b8798;font-size:10px;letter-spacing:.12em}.mock h3{font-size:28px;line-height:1.05;margin:26px 0 12px}.mock p{font-size:12px;margin:0;color:#777}.mockgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}.mockgrid div{height:65px;border-radius:10px;background:#f0efff;padding:10px;font-size:10px;font-weight:700}.mockgrid div:nth-child(2){background:#f9eee8}.mockgrid div:nth-child(3){background:#eef4f1}.mockgrid div:nth-child(4){background:#f6f0fa}
+section{padding:72px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.sectionhead h2{font-size:36px;letter-spacing:-.04em;margin:8px 0}.sectionhead p{color:var(--muted);max-width:420px;line-height:1.6;font-size:14px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 18px 45px #24243a0d}
+.productart{height:210px;padding:22px;display:flex;align-items:center;justify-content:center;background:#f0edff}.product:nth-child(2) .productart{background:#f8eee8}.product:nth-child(3) .productart{background:#eaf1ed}
+.cover{width:150px;height:170px;background:white;border-radius:8px;padding:15px;box-shadow:0 14px 28px #24243a20;transform:rotate(-5deg);display:flex;flex-direction:column;justify-content:space-between}
+.cover small{font-size:8px;letter-spacing:.12em;color:var(--accent);font-weight:800}.cover b{font-size:20px;line-height:1.05}.cover i{font-style:normal;font-size:8px;color:var(--muted)}
+.productbody{padding:20px}.tag{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:800}.product h3{margin:8px 0;font-size:19px}.product p{color:var(--muted);font-size:13px;line-height:1.6;min-height:62px}.pricebar{display:flex;align-items:center;justify-content:space-between;margin-top:18px}.price{font-size:20px;font-weight:850}
+.features{background:#f0efff}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.feature{padding:8px}.feature .num{width:38px;height:38px;border-radius:12px;background:white;color:var(--accent);display:grid;place-items:center;font-weight:850}.feature h3{font-size:17px;margin:15px 0 8px}.feature p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.aboutbox{background:var(--dark);color:white;border-radius:24px;padding:34px}.aboutbox h3{font-size:27px;line-height:1.15;margin:0 0 16px}.aboutbox p{color:#d3d3df;font-size:14px;line-height:1.7}.aboutcopy p{color:var(--muted);line-height:1.8;font-size:14px}
+.faq{max-width:800px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:750;cursor:pointer}.faq p{color:var(--muted);font-size:14px;line-height:1.7}
+footer{background:var(--dark);color:white;padding:42px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot small{color:#c3c2ce}
+.overlay{display:none;position:fixed;inset:0;background:#11182777;z-index:10}.overlay.open{display:block}.drawer{position:absolute;right:0;top:0;height:100%;width:min(440px,100%);background:white;padding:26px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.x{border:0;background:#f2f2f6;border-radius:50%;width:36px;height:36px;font-size:20px}.cartitem{display:flex;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}.cartitem small{display:block;color:var(--muted);margin-top:5px}.remove{border:0;background:none;color:#9b5360;font-size:12px}.total{display:flex;justify-content:space-between;font-size:19px;font-weight:850;padding:22px 0}.notice{background:#fff6e8;border:1px solid #f1dfbf;padding:12px;border-radius:12px;color:#6b542d;font-size:12px;line-height:1.5}
+.empty{color:var(--muted);padding:35px 0;text-align:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:58px 0}.visual{min-height:310px}.products{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr}.links{display:none}.featuregrid{grid-template-columns:1fr}.sectionhead{display:block}}
+@media(max-width:540px){.wrap{padding:0 17px}.products{grid-template-columns:1fr}.nav{height:66px}.hero{gap:28px}.hero p{font-size:15px}section{padding:54px 0}.sectionhead h2{font-size:30px}.foot{display:block}.foot small{display:block;margin-top:12px}}
+</style>
+</head>
+<body>
+<div class="top">RESSOURCES DIGITALES • ACCÈS IMMÉDIAT APRÈS ACHAT (APRÈS ACTIVATION DU PAIEMENT)</div>
+<header><div class="wrap nav">
+<a class="logo" href="#">ORVÉLY<span>.</span></a>
+<nav class="links"><a href="#boutique">Boutique</a><a href="#concept">Le concept</a><a href="#faq">FAQ</a></nav>
+<div class="navright"><button class="cartbtn" id="openCart">Panier <span id="count">0</span></button></div>
+</div></header>
 <main>
-<section class="hero" id="accueil"><div><span class="pill">✦ Le studio des créateurs</span><h1>Crée mieux.<br><span class="gradient">Publie plus.</span></h1><p>ZYVANTA réunit des outils simples pour trouver des idées, préparer tes contenus et organiser tes publications. Moins de temps à chercher, plus de temps à créer.</p><div class="actions"><button onclick="document.getElementById('outils').scrollIntoView({behavior:'smooth'})">✦ Commencer gratuitement</button><button class="outline" onclick="document.getElementById('outils').scrollIntoView({behavior:'smooth'})">Découvrir les outils →</button></div></div><div class="hero-art" aria-label="Logo Z stylisé"><span class="float f1">▶</span><span class="float f2">▥</span><span class="float f3">♫</span><span class="float f4">◎</span><div class="big-z">Z</div></div></section>
-<section id="outils"><div class="tools-layout"><div class="tools-intro"><div class="eyebrow">TES OUTILS</div><h2>5 outils puissants,<br>à portée de main</h2><p>Gagne du temps et donne vie à tes prochaines idées.</p></div><div class="tools">
-<article class="tool"><div class="ico">💡</div><h3>Générateur d'idées</h3><p>Trouve des idées originales selon ton thème et ta plateforme.</p><button onclick="openTool('ideas')">Utiliser →</button></article>
-<article class="tool"><div class="ico">✍️</div><h3>Accroches & légendes</h3><p>Crée des accroches et des légendes qui captivent.</p><button onclick="openTool('caption')">Utiliser →</button></article>
-<article class="tool"><div class="ico">🗓️</div><h3>Mini planning</h3><p>Organise ton contenu en quelques clics.</p><button onclick="openTool('plan')">Utiliser →</button></article>
-<article class="tool"><div class="ico">🎬</div><h3>Scripts vidéo</h3><p>Prépare une trame pour tes prochaines vidéos.</p><button onclick="openTool('script')">Utiliser →</button></article>
-<article class="tool"><div class="ico">📣</div><h3>Publications multi-réseaux</h3><p>Adapte ton contenu à différents formats.</p><button onclick="openTool('post')">Utiliser →</button></article></div></div>
-<div class="workspace" id="workspace"><h3 id="toolTitle">Outil</h3><p id="toolDesc"></p><div id="toolFields"></div><button onclick="generate()">Générer</button> <button class="outline" onclick="copyResult()">Copier</button> <button class="outline" onclick="saveCreation()">Enregistrer</button> <button class="outline" onclick="saveOnlineCreation()">Enregistrer en ligne</button><div class="result" id="result" aria-live="polite">Ton résultat apparaîtra ici.</div></div></section>
-<section class="split"><div class="saved-panel" id="mes-creations"><div class="eyebrow">✦ TA BIBLIOTHÈQUE</div><h2>Retrouve toutes tes idées et projets</h2><p>Enregistre tes scripts, idées et publications pour les retrouver sur cet appareil.</p><button class="outline" onclick="document.getElementById('savedList').scrollIntoView({behavior:'smooth'})">Voir mes créations →</button><div id="savedList" class="saved-list"><p class="note">Aucune création enregistrée pour le moment.</p></div>
-<div class="account-box" id="account">
-  <div class="eyebrow">✦ TON ESPACE PERSONNEL</div>
-  <h3>Compte et sauvegarde en ligne</h3>
-  <p>Crée un compte ou connecte-toi pour retrouver tes créations en ligne. Utilise une adresse e-mail à laquelle tu as accès.</p>
-  <div id="authForm">
-    <div class="account-grid">
-      <input class="field" id="authEmail" type="email" autocomplete="email" placeholder="Adresse e-mail">
-      <input class="field" id="authPassword" type="password" autocomplete="current-password" placeholder="Mot de passe (6 caractères minimum)">
-    </div>
-    <div class="account-actions">
-      <button onclick="signUp()">Créer mon compte</button>
-      <button class="outline" onclick="signIn()">Me connecter</button>
-    </div>
-  </div>
-  <div id="signedIn" hidden>
-    <p id="signedInEmail"></p>
-    <div class="account-actions">
-      <button class="outline" onclick="signOut()">Me déconnecter</button>
-      <button onclick="loadOnlineCreations()">Actualiser mes créations</button>
-    </div>
-  </div>
-  <div class="account-status" id="accountStatus" role="status">Le compte en ligne sera disponible après la configuration et le test.</div>
-  <h4 style="margin:18px 0 6px">Mes créations en ligne</h4>
-  <div id="onlineList" class="online-list"><p class="note">Connecte-toi pour afficher tes créations en ligne.</p></div>
+<div class="wrap hero">
+<div><div class="kicker">Digital tools for creators</div>
+<h1>Des idées claires.<br>Du contenu mieux organisé.</h1>
+<p>Des kits numériques simples et pratiques pour aider les créateurs à trouver des idées, préparer leurs publications et avancer avec méthode.</p>
+<div class="heroactions"><a class="btn purple" href="#boutique">Découvrir la boutique</a><a class="btn light" href="#concept">Notre approche</a></div>
 </div>
+<div class="visual"><div class="mock"><div class="mocktop"><b>ORVÉLY STUDIO</b><span>VOL. 01</span></div><h3>CREATE<br>WITH CLARITY.</h3><p>Plan. Create. Improve.</p><div class="mockgrid"><div>IDEAS<br>LIBRARY</div><div>CONTENT<br>PLANNER</div><div>VIDEO<br>SCRIPTS</div><div>WEEKLY<br>REVIEW</div></div></div></div>
 </div>
-<div id="offres"><div class="eyebrow">♛ NOS OFFRES</div><h2>Choisis ton plan</h2><p class="note">Commence gratuitement. L'offre Premium sera définie après les tests.</p><div class="pricing"><div class="pricecard"><div class="eyebrow">STARTER</div><h3>Gratuit</h3><div class="price">0 €</div><ul><li>Les 5 outils de création</li><li>Enregistrement local</li><li>Accès immédiat</li></ul><button class="outline" onclick="document.getElementById('outils').scrollIntoView({behavior:'smooth'})">Commencer</button></div><div class="pricecard featured"><div class="eyebrow">POUR ALLER PLUS LOIN</div><h3>Premium</h3><div class="price">Bientôt</div><ul><li>Fonctionnalités avancées à venir</li><li>Bibliothèque enrichie</li><li>Options supplémentaires</li></ul><button onclick="alert('Le Premium est encore en préparation. Aucun paiement n’est activé.')">Bientôt disponible</button></div></div><p class="note">Aucun abonnement ni paiement n'est activé pour le moment.</p></div></section>
-<section id="apropos" class="footer"><div><strong>ZYVANTA.</strong><br>CREATE WITHOUT LIMITS.</div><div>Prototype en cours de construction. Les créations sont enregistrées dans le navigateur utilisé ; aucun compte ni stockage en ligne n'est activé.</div><div>© 2026 ZYVANTA</div></section>
-</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
-let current='ideas';
-function openTool(type){current=type;const w=document.getElementById('workspace');w.classList.add('show');document.getElementById('result').textContent='Ton résultat apparaîtra ici.';let title='',desc='',fields='';
-if(type==='ideas'){title='Générateur d’idées';desc='Choisis ton thème et ton réseau.';fields='<label>Ton thème</label><input class="field" id="topic" placeholder="Ex. cuisine, sport, beauté, gaming"><label>Plateforme</label><select class="field" id="platform"><option>TikTok</option><option>Instagram</option><option>YouTube</option></select>'}
-if(type==='caption'){title='Accroches & légendes';desc='Décris ton contenu pour obtenir des propositions.';fields='<label>Sujet de ta vidéo</label><input class="field" id="subject" placeholder="Ex. ma routine du matin"><label>Ton</label><select class="field" id="tone"><option>Amical</option><option>Drôle</option><option>Inspirant</option><option>Professionnel</option></select>'}
-if(type==='plan'){title='Mini planning';desc='Choisis ton sujet principal pour préparer une semaine.';fields='<label>Ton thème principal</label><input class="field" id="theme" placeholder="Ex. fitness, dessin, études, voyage">'}
-if(type==='script'){title='Générateur de script vidéo';desc='Prépare une trame de vidéo à personnaliser.';fields='<label>Sujet de la vidéo</label><input class="field" id="scriptTopic" placeholder="Ex. 5 astuces pour mieux dessiner"><label>Durée</label><select class="field" id="duration"><option>30 secondes</option><option>60 secondes</option><option>90 secondes</option><option>3 minutes</option></select><label>Style</label><select class="field" id="scriptStyle"><option>Pédagogique</option><option>Drôle et léger</option><option>Storytelling</option><option>Motivant</option></select>'}
-if(type==='post'){title='Post multi-réseaux';desc='Prépare une base de publication adaptée à ton réseau.';fields='<label>Ton idée</label><input class="field" id="postIdea" placeholder="Ex. lancement de ma nouvelle collection"><label>Réseau</label><select class="field" id="postPlatform"><option>Instagram</option><option>TikTok</option><option>YouTube</option><option>LinkedIn</option><option>Blog</option></select>'}
-document.getElementById('toolTitle').textContent=title;document.getElementById('toolDesc').textContent=desc;document.getElementById('toolFields').innerHTML=fields;w.scrollIntoView({behavior:'smooth',block:'center'})}
-function generate(){let out='';
-if(current==='ideas'){let t=document.getElementById('topic').value.trim()||'ton univers';let p=document.getElementById('platform').value;out=`10 idées pour ${p} autour de « ${t} » :\n\n1. 3 choses que tu aurais aimé savoir sur ${t}.\n2. Une erreur fréquente des débutants.\n3. Les coulisses de ta dernière création.\n4. Avant / après : montre ton évolution.\n5. Réponds à une question souvent posée.\n6. Ton top 5 de ressources ou astuces.\n7. Une journée dans ta vie de créateur.\n8. Vrai ou faux : une idée reçue sur ${t}.\n9. Ton avis sur une tendance du moment.\n10. Un défi à proposer à ta communauté.`}
-if(current==='caption'){let s=document.getElementById('subject').value.trim()||'mon nouveau contenu';let tone=document.getElementById('tone').value;out=`ACCROCHES :\n1. Tu veux découvrir ${s} ? Voici ce que j’ai appris.\n2. J’aurais aimé connaître cette astuce plus tôt…\n3. Garde cette idée pour ta prochaine session !\n\nLÉGENDE :\nAujourd’hui, je partage ${s}. Dis-moi en commentaire ce que tu en penses et quelle partie tu veux voir ensuite !\n\n#créationdecontenu #conseils #${s.toLowerCase().replace(/[^a-z0-9]/g,'')}\n\nTon choisi : ${tone}. Pense à adapter le texte à ta propre expérience.`}
-if(current==='plan'){let t=document.getElementById('theme').value.trim()||'ton thème';out=`TON PLANNING DE LA SEMAINE — ${t.toUpperCase()}\n\nLundi : conseil rapide pour débuter.\nMardi : coulisses ou processus de création.\nMercredi : répondre à une question de ta communauté.\nJeudi : astuce pratique en 3 étapes.\nVendredi : tendance revisitée à ta façon.\nSamedi : partage d'une expérience personnelle.\nDimanche : bilan de la semaine et question aux abonnés.\n\nAstuce : adapte la fréquence à ton temps disponible et privilégie la qualité.`}
-
-if(current==='script'){let t=document.getElementById('scriptTopic').value.trim()||'ton sujet';let d=document.getElementById('duration').value;let style=document.getElementById('scriptStyle').value;out=`TRAME DE VIDÉO — ${t.toUpperCase()}\nDurée : ${d} | Style : ${style}\n\n1. ACCROCHE\n« Tu veux en savoir plus sur ${t} ? Voici les points essentiels. »\n\n2. INTRODUCTION\nPrésente le sujet et explique pourquoi il intéresse ton audience.\n\n3. DÉROULÉ\n• Point 1 : donne une information concrète.\n• Point 2 : illustre avec un exemple ou une démonstration.\n• Point 3 : partage une astuce ou une erreur à éviter.\n\n4. CONCLUSION\nRésume l’idée principale et invite ton audience à partager son expérience.\n\nPersonnalise cette trame avec tes propres exemples et vérifie les informations avant publication.`}
-if(current==='post'){let idea=document.getElementById('postIdea').value.trim()||'mon idée';let platform=document.getElementById('postPlatform').value;out=`BROUILLON POUR ${platform.toUpperCase()}\n\nACCROCHE\nAujourd’hui, j’aimerais vous parler de ${idea}.\n\nMESSAGE\nExplique pourquoi ce sujet est important, ajoute un exemple concret et partage un conseil utile.\n\nQUESTION À LA COMMUNAUTÉ\nEt toi, qu’en penses-tu ? Partage ton avis en commentaire.\n\nAdapte le ton et la longueur aux habitudes de ton audience sur ${platform}.`}
-document.getElementById('result').textContent=out}
-function copyResult(){let text=document.getElementById('result').textContent;if(navigator.clipboard&&text)navigator.clipboard.writeText(text).then(()=>alert('Résultat copié !')).catch(()=>alert('Sélectionne le résultat pour le copier.'));else alert('Sélectionne le résultat pour le copier.')}
-
-const STORAGE_KEY = 'nexora_creations_v1';
-
-function getSavedCreations(){
-  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
-  catch(e) { return []; }
+<section id="boutique"><div class="wrap">
+<div class="sectionhead"><div><div class="kicker">La collection</div><h2>Les essentiels des créateurs</h2></div><p>Des ressources téléchargeables conçues pour transformer une page blanche en plan d'action.</p></div>
+<div class="products">
+<article class="product"><div class="productart"><div class="cover"><small>ORVÉLY / 001</small><b>CREATOR<br>MASTER KIT</b><i>Ideas • Hooks • Planning</i></div></div><div class="productbody"><div class="tag">Pack complet</div><h3>Creator Master Kit</h3><p>100 idées, 50 accroches, 20 scripts et des outils de planification pour organiser tes contenus.</p><div class="pricebar"><span class="price">19,90 €</span><button class="btn add" data-id="kit">Ajouter</button></div></div></article>
+<article class="product"><div class="productart"><div class="cover"><small>ORVÉLY / 002</small><b>CONTENT<br>PLANNER</b><i>Plan your month</i></div></div><div class="productbody"><div class="tag">Organisation</div><h3>Content Planner</h3><p>Un planning éditorial simple pour répartir tes idées, formats et publications sur le mois.</p><div class="pricebar"><span class="price">8,90 €</span><button class="btn add" data-id="planner">Ajouter</button></div></div></article>
+<article class="product"><div class="productart"><div class="cover"><small>ORVÉLY / 003</small><b>HOOKS<br>LIBRARY</b><i>Start strong</i></div></div><div class="productbody"><div class="tag">Idées & accroches</div><h3>Hooks Library</h3><p>Une bibliothèque d'accroches adaptables pour lancer des vidéos sans tomber dans le piège du clickbait.</p><div class="pricebar"><span class="price">6,90 €</span><button class="btn add" data-id="hooks">Ajouter</button></div></div></article>
+</div>
+<p style="font-size:11px;color:#81838c;margin-top:16px">Maquette de boutique : les produits 2 et 3 sont des fiches de présentation à finaliser avant toute vente. Le produit 1 est fourni en PDF dans le dossier du site.</p>
+</div></section>
+<section class="features" id="concept"><div class="wrap"><div class="sectionhead"><div><div class="kicker">Pourquoi ORVÉLY</div><h2>Simple, utile, concret.</h2></div></div>
+<div class="featuregrid">
+<div class="feature"><div class="num">01</div><h3>Prêt à personnaliser</h3><p>Des bases structurées que tu peux adapter à ton sujet, ton audience et ta façon de créer.</p></div>
+<div class="feature"><div class="num">02</div><h3>À ton rythme</h3><p>Utilise les ressources quand tu en as besoin, sans abonnement à notre boutique.</p></div>
+<div class="feature"><div class="num">03</div><h3>Sans promesse magique</h3><p>Des outils d'organisation et de création, pas des garanties de vues, de clients ou de revenus.</p></div>
+</div></div></section>
+<section><div class="wrap aboutgrid"><div class="aboutcopy"><div class="kicker">Notre philosophie</div><h2 style="font-size:36px;letter-spacing:-.04em">Créer mieux commence par un plan clair.</h2><p>ORVÉLY imagine des ressources digitales pour rendre la création de contenu plus simple à organiser. Chaque outil doit être facile à comprendre, utile dès la première utilisation et suffisamment flexible pour s'adapter à différents projets.</p></div><div class="aboutbox"><h3>Moins de page blanche.<br>Plus de passage à l'action.</h3><p>Choisis une idée, adapte-la à ton public, prépare ton contenu et observe ce qui fonctionne. Construis ton propre système au fil du temps.</p></div></div></section>
+<section id="faq"><div class="wrap faq"><div class="kicker">Questions fréquentes</div><h2 style="font-size:34px;letter-spacing:-.04em">Avant de commencer</h2>
+<details><summary>Comment reçoit-on un produit numérique ?</summary><p>Dans la version finale, le client reçoit un lien de téléchargement après confirmation du paiement. Cette automatisation doit être reliée à une plateforme de paiement et de livraison numérique.</p></details>
+<details><summary>Les produits garantissent-ils des résultats ?</summary><p>Non. Ils fournissent des modèles et des pistes de travail. Les résultats dépendent du sujet, de la qualité des contenus, de l'audience et de nombreux autres facteurs.</p></details>
+<details><summary>La boutique accepte-t-elle déjà les paiements ?</summary><p>Pas encore. Cette version est une maquette interactive avec panier. Il faut connecter un prestataire de paiement, configurer les conditions de vente et tester une commande avant ouverture au public.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="logo" href="#">ORVÉLY<span style="color:#aaa4ff">.</span></a><small>Digital tools for creators</small></div><small>© 2026 ORVÉLY Studio • Démo de boutique à configurer avant commercialisation</small></div></footer>
+<div class="overlay" id="overlay"><div class="drawer"><div class="drawerhead"><b>Ton panier</b><button class="x" id="closeCart">×</button></div><div id="cartitems"></div><div class="total"><span>Total</span><span id="total">0,00 €</span></div><div class="notice">Démo : le panier fonctionne, mais le paiement réel n'est pas encore connecté. Ne prends pas de commande avant l'activation d'un prestataire de paiement et la configuration de la livraison.</div></div></div>
+<script>
+const catalog={
+ kit:{name:"Creator Master Kit",price:19.90},
+ planner:{name:"Content Planner",price:8.90},
+ hooks:{name:"Hooks Library",price:6.90}
+};
+let cart={};
+const euro=n=>n.toLocaleString("fr-FR",{style:"currency",currency:"EUR"});
+const overlay=document.getElementById("overlay");
+function render(){
+ const count=Object.values(cart).reduce((a,b)=>a+b,0);
+ document.getElementById("count").textContent=count;
+ const area=document.getElementById("cartitems");
+ area.innerHTML="";
+ let total=0;
+ if(!count){area.innerHTML='<div class="empty">Ton panier est vide.<br><small>Ajoute un produit pour le retrouver ici.</small></div>'}
+ Object.entries(cart).forEach(([id,qty])=>{
+  const p=catalog[id];total+=p.price*qty;
+  const row=document.createElement("div");row.className="cartitem";
+  row.innerHTML=`<div><b>${p.name}</b><small>Quantité : ${qty} · ${euro(p.price)}</small></div><div><b>${euro(p.price*qty)}</b><br><button class="remove" data-remove="${id}">Retirer</button></div>`;
+  area.appendChild(row);
+ });
+ document.getElementById("total").textContent=euro(total);
+ area.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{delete cart[b.dataset.remove];render()});
 }
-
-function saveCreation(){
-  const content = document.getElementById('result').textContent.trim();
-  if(!content || content === 'Ton résultat apparaîtra ici.'){
-    alert('Génère d’abord un résultat avant de l’enregistrer.');
-    return;
-  }
-  const title = document.getElementById('toolTitle').textContent || 'Ma création';
-  const items = getSavedCreations();
-  items.unshift({id: Date.now(), title, content, date: new Date().toLocaleString('fr-FR')});
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
-    renderSavedCreations();
-    alert('Création enregistrée dans Mes créations sur cet appareil !');
-  } catch(e) {
-    alert('Impossible d’enregistrer : le stockage du navigateur est peut-être désactivé ou plein.');
-  }
-}
-
-function renderSavedCreations(){
-  const container = document.getElementById('savedList');
-  if(!container) return;
-  const items = getSavedCreations();
-  if(items.length === 0){
-    container.innerHTML = '<p class="note">Aucune création enregistrée pour le moment.</p>';
-    return;
-  }
-  container.innerHTML = items.map(item => `
-    <article class="saved-item">
-      <h4>${escapeHTML(item.title)}</h4>
-      <small>Enregistré le ${escapeHTML(item.date)}</small>
-      <pre>${escapeHTML(item.content)}</pre>
-      <div class="saved-actions">
-        <button class="outline" onclick="copySavedCreation(${Number(item.id)})">Copier</button>
-        <button class="outline" onclick="deleteSavedCreation(${Number(item.id)})">Supprimer</button>
-      </div>
-    </article>
-  `).join('');
-}
-
-function escapeHTML(value){
-  return String(value).replace(/[&<>"']/g, char => ({
-    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-  }[char]));
-}
-
-function deleteSavedCreation(id){
-  const remaining = getSavedCreations().filter(item => item.id !== id);
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(remaining));
-  renderSavedCreations();
-}
-
-function copySavedCreation(id){
-  const item = getSavedCreations().find(entry => entry.id === id);
-  if(!item) return;
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(item.content)
-      .then(() => alert('Création copiée !'))
-      .catch(() => alert('La copie automatique n’a pas fonctionné.'));
-  } else {
-    alert('La copie automatique n’est pas disponible dans ce navigateur.');
-  }
-}
-
-
-// Configuration Supabase de ZYVANTA : URL du projet + clé Publishable.
-const SUPABASE_URL = "https://qjefiuolejwyvzjsopzx.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_R3Y6EaXmNp9ZkkIziGYX7g_SmV_t2Og";
-let supabaseClient = null;
-let currentUser = null;
-
-function setAccountStatus(message){
-  const el = document.getElementById('accountStatus');
-  if(el) el.textContent = message;
-}
-function initSupabase(){
-  if(!window.supabase || !window.supabase.createClient){
-    setAccountStatus("Impossible de charger le service de compte. Vérifie ta connexion internet.");
-    return;
-  }
-  try{
-    supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
-    supabaseClient.auth.getSession().then(({data, error}) => {
-      if(error) { setAccountStatus("Erreur de connexion au compte : " + error.message); return; }
-      updateAuthUI(data.session);
-    });
-    supabaseClient.auth.onAuthStateChange((_event, session) => updateAuthUI(session));
-  }catch(error){
-    setAccountStatus("Configuration du compte indisponible : " + error.message);
-  }
-}
-function updateAuthUI(session){
-  currentUser = session && session.user ? session.user : null;
-  document.getElementById('authForm').hidden = !!currentUser;
-  document.getElementById('signedIn').hidden = !currentUser;
-  document.getElementById('signedInEmail').textContent = currentUser ? "Connecté : " + currentUser.email : "";
-  if(currentUser){
-    setAccountStatus("Tu es connecté. Tes créations peuvent maintenant être enregistrées en ligne.");
-    loadOnlineCreations();
-  }else{
-    setAccountStatus("Connecte-toi ou crée un compte pour utiliser la sauvegarde en ligne.");
-    document.getElementById('onlineList').innerHTML = '<p class="note">Connecte-toi pour afficher tes créations en ligne.</p>';
-  }
-}
-async function signUp(){
-  if(!supabaseClient){setAccountStatus("Le service de compte n'est pas encore chargé.");return;}
-  const email = document.getElementById('authEmail').value.trim();
-  const password = document.getElementById('authPassword').value;
-  if(!email || password.length < 6){setAccountStatus("Saisis une adresse e-mail valide et un mot de passe d'au moins 6 caractères.");return;}
-  setAccountStatus("Création du compte en cours…");
-  const {data, error} = await supabaseClient.auth.signUp({email, password});
-  if(error){setAccountStatus("Création impossible : " + error.message);return;}
-  if(data.session) setAccountStatus("Compte créé et connecté !");
-  else setAccountStatus("Compte créé. Vérifie ta boîte mail pour confirmer ton adresse, puis connecte-toi.");
-}
-async function signIn(){
-  if(!supabaseClient){setAccountStatus("Le service de compte n'est pas encore chargé.");return;}
-  const email = document.getElementById('authEmail').value.trim();
-  const password = document.getElementById('authPassword').value;
-  if(!email || !password){setAccountStatus("Saisis ton adresse e-mail et ton mot de passe.");return;}
-  setAccountStatus("Connexion en cours…");
-  const {error} = await supabaseClient.auth.signInWithPassword({email, password});
-  if(error) setAccountStatus("Connexion impossible : " + error.message);
-}
-async function signOut(){
-  if(!supabaseClient) return;
-  const {error} = await supabaseClient.auth.signOut();
-  if(error) setAccountStatus("Déconnexion impossible : " + error.message);
-}
-async function saveOnlineCreation(){
-  if(!currentUser){setAccountStatus("Connecte-toi d'abord pour enregistrer en ligne.");document.getElementById('account').scrollIntoView({behavior:'smooth'});return;}
-  const content = document.getElementById('result').textContent.trim();
-  if(!content || content === 'Ton résultat apparaîtra ici.'){setAccountStatus("Génère d'abord un résultat avant de l'enregistrer.");return;}
-  const title = document.getElementById('toolTitle').textContent || 'Ma création';
-  setAccountStatus("Enregistrement en ligne…");
-  const {error} = await supabaseClient.from('creations').insert({
-    user_id: currentUser.id,
-    title: title,
-    content: content,
-    tool: current
-  });
-  if(error){setAccountStatus("Enregistrement impossible : " + error.message);return;}
-  setAccountStatus("Création enregistrée dans ton compte !");
-  await loadOnlineCreations();
-}
-async function loadOnlineCreations(){
-  if(!currentUser || !supabaseClient) return;
-  const list = document.getElementById('onlineList');
-  list.innerHTML = '<p class="note">Chargement…</p>';
-  const {data, error} = await supabaseClient.from('creations')
-    .select('id,title,content,tool,created_at')
-    .eq('user_id', currentUser.id)
-    .order('created_at', {ascending:false});
-  if(error){list.innerHTML = '<p class="note">Impossible de charger les créations : ' + escapeHTML(error.message) + '</p>';return;}
-  if(!data || !data.length){list.innerHTML = '<p class="note">Aucune création enregistrée en ligne pour le moment.</p>';return;}
-  list.innerHTML = data.map(item => `
-    <article class="online-item">
-      <h4>${escapeHTML(item.title || 'Ma création')}</h4>
-      <pre>${escapeHTML(item.content || '')}</pre>
-      <div class="saved-actions">
-        <button class="outline" onclick="copyOnlineCreation('${item.id}')">Copier</button>
-        <button class="outline" onclick="deleteOnlineCreation('${item.id}')">Supprimer</button>
-      </div>
-    </article>
-  `).join('');
-}
-async function copyOnlineCreation(id){
-  if(!currentUser) return;
-  const {data, error} = await supabaseClient.from('creations').select('content').eq('id',id).eq('user_id',currentUser.id).single();
-  if(error || !data){setAccountStatus("Impossible de récupérer cette création.");return;}
-  try{await navigator.clipboard.writeText(data.content);setAccountStatus("Création copiée !");}
-  catch(e){setAccountStatus("Copie indisponible dans ce navigateur.");}
-}
-async function deleteOnlineCreation(id){
-  if(!currentUser || !confirm("Supprimer cette création de ton compte ?")) return;
-  const {error} = await supabaseClient.from('creations').delete().eq('id',id).eq('user_id',currentUser.id);
-  if(error){setAccountStatus("Suppression impossible : " + error.message);return;}
-  setAccountStatus("Création supprimée.");
-  await loadOnlineCreations();
-}
-
-renderSavedCreations();
-initSupabase();
-
-</script></body></html>
+document.querySelectorAll(".add").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.id;cart[id]=(cart[id]||0)+1;render();overlay.classList.add("open")}));
+document.getElementById("openCart").onclick=()=>overlay.classList.add("open");
+document.getElementById("closeCart").onclick=()=>overlay.classList.remove("open");
+overlay.addEventListener("click",e=>{if(e.target===overlay)overlay.classList.remove("open")});
+render();
+</script>
+</body></html>
